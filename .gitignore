@@ -1,0 +1,39 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+token.txt
+
+# Node.js dependencies
+node_modules/
+
+# Log files
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Python dependencies and cache (if applicable)
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing and cache
+coverage/
+.cache/
